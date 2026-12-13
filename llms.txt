@@ -14,7 +14,6 @@ Facts:
 - Privacy: notes are stored on the iPhone. Search, text recognition and transcription run on the device. No Ferret account, no ads, no analytics. Optional iCloud Sync uses the user's private iCloud database.
 - Deleted notes stay in Settings → Recently Deleted for 30 days.
 - Export: each chatbook as a ZIP with a plain-text file and the original media, free.
-- Ferret is not affiliated with WhatsApp.
 
 ## Pages
 
