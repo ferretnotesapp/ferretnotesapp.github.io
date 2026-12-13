@@ -1,0 +1,23 @@
+# Ferret: Notes to Self
+
+> Ferret is an iPhone notes app that works like texting yourself. You save notes, links, photos, screenshots, files and voice notes without choosing a folder. Later you find them by a related word, the text inside a screenshot or something said in a voice note. It is on the App Store for iPhone with iOS 18 or later. App Store: https://apps.apple.com/app/id6846385029
+
+Facts:
+
+- Developer: Ferret. Contact: ferretnotesapp@gmail.com
+- Platform: iPhone, iOS 18 or later. English.
+- Price: free. Ferret Pro is $3.99 a month or $29.99 a year in the US, with a 7-day free trial. Other countries see local App Store prices.
+- Free plan: unlimited notes, photos, files and voice notes; exact-word search; checklists; pins; replies; WhatsApp chat import; export.
+- Ferret Pro adds: search by related words (search "couch", find a note about a sofa), search the text in photos and screenshots, search voice note transcripts, automatic collections (Movies & TV, links, recipes, places), suggested threads, new reminders, and iCloud Sync.
+- Saving: in-app composer, Share Sheet from any app, Siri and Shortcuts ("Quick capture in Ferret"), Action button.
+- Checklists: one item per line; each item can have its own reminder; reminders can repeat daily, on weekdays, weekly, monthly or yearly.
+- Privacy: notes are stored on the iPhone. Search, text recognition and transcription run on the device. No Ferret account, no ads, no analytics. Optional iCloud Sync uses the user's private iCloud database.
+- Deleted notes stay in Settings → Recently Deleted for 30 days.
+- Export: each chatbook as a ZIP with a plain-text file and the original media, free.
+- Ferret is not affiliated with WhatsApp.
+
+## Pages
+
+- [Home](https://ferretnotesapp.github.io/): what Ferret does, with search examples and prices
+- [Help](https://ferretnotesapp.github.io/support/): restoring notes, WhatsApp import, export, restoring and cancelling Pro
+- [Privacy policy](https://ferretnotesapp.github.io/privacy-policy/): what is stored where and which network requests the app makes
