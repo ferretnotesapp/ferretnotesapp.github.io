@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ferretnotesapp.github.io/sitemap.xml
